@@ -1,7 +1,9 @@
 "use client";
 
 import { motion, useInView } from "framer-motion";
-import { useRef } from "react";
+import { useRef, useState, useEffect, useCallback } from "react";
+import Image from "next/image";
+import { ExternalLink, ChevronLeft, ChevronRight } from "lucide-react";
 
 const projects = [
   {
@@ -11,11 +13,13 @@ const projects = [
     desc: "Full-stack educational platform with AI-assisted learning paths, interactive code execution, and LLM-powered Q&A. Supports structured curriculum delivery, progress tracking, and personalized recommendations.",
     tech: ["Flutter", "FastAPI", "Supabase", "LLM Integration", "Python"],
     github: "https://github.com/SaadAhmad04",
-    gradient: "from-cyan-500/10 to-cyan-500/0",
-    border: "border-cyan-500/15 hover:border-cyan-500/40",
+    border: "border-sky-400/30 dark:border-sky-400/20 hover:border-sky-400/60",
     tag: "EdTech · AI",
-    icon: "🎓",
-    screenshotBg: "from-cyan-950/60 to-cyan-900/20",
+    screenshots: [
+      "/assets/projects/cs-eduhub/screenshot-1.png",
+      "/assets/projects/cs-eduhub/screenshot-2.png",
+      "/assets/projects/cs-eduhub/screenshot-3.png",
+    ],
   },
   {
     name: "QuickPost",
@@ -24,11 +28,13 @@ const projects = [
     desc: "Mobile-first short video platform with vertical feed, like/follow mechanics, real-time notifications via Firebase, and cloud-based video storage. Designed for sub-second content delivery on low-bandwidth connections.",
     tech: ["Flutter", "Firebase", "Cloud Storage", "Firestore", "Real-time"],
     github: "https://github.com/SaadAhmad04/QuickPost",
-    gradient: "from-blue-500/10 to-blue-500/0",
-    border: "border-blue-500/15 hover:border-blue-500/40",
+    border: "border-blue-400/30 dark:border-blue-400/20 hover:border-blue-400/60",
     tag: "Social · Mobile",
-    icon: "🎬",
-    screenshotBg: "from-blue-950/60 to-blue-900/20",
+    screenshots: [
+      "/assets/projects/quickpost/screenshot-1.png",
+      "/assets/projects/quickpost/screenshot-2.png",
+      "/assets/projects/quickpost/screenshot-3.png",
+    ],
   },
   {
     name: "ClosetHunt",
@@ -37,13 +43,66 @@ const projects = [
     desc: "End-to-end e-commerce mobile application for fashion retail with product browsing, cart management, order tracking, and Razorpay payment gateway integration. Firebase backend handles auth, inventory, and order state.",
     tech: ["Flutter", "Firebase", "Razorpay", "E-commerce", "Dart"],
     github: "https://github.com/SaadAhmad04/ClosetHunt",
-    gradient: "from-violet-500/10 to-violet-500/0",
-    border: "border-violet-500/15 hover:border-violet-500/40",
+    border: "border-violet-400/30 dark:border-violet-400/20 hover:border-violet-400/60",
     tag: "E-commerce · Mobile",
-    icon: "👗",
-    screenshotBg: "from-violet-950/60 to-violet-900/20",
+    screenshots: [
+      "/assets/projects/closethunt/screenshot-1.png",
+      "/assets/projects/closethunt/screenshot-2.png",
+    ],
   },
 ];
+
+function Carousel({ screenshots, name }: { screenshots: string[]; name: string }) {
+  const [current, setCurrent] = useState(0);
+  const [hovered, setHovered] = useState(false);
+  const count = screenshots.length;
+  const prev = useCallback(() => setCurrent((c) => (c - 1 + count) % count), [count]);
+  const next = useCallback(() => setCurrent((c) => (c + 1) % count), [count]);
+
+  useEffect(() => {
+    if (hovered) return;
+    const id = setInterval(next, 3000);
+    return () => clearInterval(id);
+  }, [hovered, next]);
+
+  return (
+    <div
+      className="relative h-[220px] bg-[var(--bg-subtle)] border-b border-[var(--border)] overflow-hidden select-none"
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+    >
+      {screenshots.map((src, i) => (
+        <div
+          key={src}
+          className="absolute inset-0 transition-opacity duration-500"
+          style={{ opacity: i === current ? 1 : 0, zIndex: i === current ? 1 : 0 }}
+        >
+          <Image src={src} alt={`${name} screenshot ${i + 1}`} fill className="object-cover" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
+        </div>
+      ))}
+      <div className="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-black/40 to-transparent z-10 pointer-events-none" />
+
+      {count > 1 && (
+        <>
+          <button onClick={(e) => { e.stopPropagation(); prev(); }} aria-label="Previous" className="absolute left-2 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-black/50 border border-white/10 flex items-center justify-center text-white opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-200 hover:bg-black/70">
+            <ChevronLeft size={16} />
+          </button>
+          <button onClick={(e) => { e.stopPropagation(); next(); }} aria-label="Next" className="absolute right-2 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-black/50 border border-white/10 flex items-center justify-center text-white opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-200 hover:bg-black/70">
+            <ChevronRight size={16} />
+          </button>
+        </>
+      )}
+
+      {count > 1 && (
+        <div className="absolute bottom-2 left-1/2 -translate-x-1/2 z-20 flex gap-1.5">
+          {screenshots.map((_, i) => (
+            <button key={i} onClick={(e) => { e.stopPropagation(); setCurrent(i); }} aria-label={`Screenshot ${i + 1}`} className={`w-2 h-2 rounded-full transition-all duration-200 ${i === current ? "bg-white scale-110" : "bg-white/40 hover:bg-white/70"}`} />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
 
 function ProjectCard({ project, index }: { project: typeof projects[0]; index: number }) {
   return (
@@ -53,66 +112,28 @@ function ProjectCard({ project, index }: { project: typeof projects[0]; index: n
       viewport={{ once: true, margin: "-60px" }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
       whileHover={{ y: -6 }}
-      className={`group relative rounded-2xl border ${project.border} bg-gradient-to-br ${project.gradient} to-transparent flex flex-col overflow-hidden transition-all duration-300`}
+      className={`group relative rounded-2xl border ${project.border} bg-[var(--bg-card)] flex flex-col overflow-hidden transition-all duration-300 shadow-sm hover:shadow-lg`}
     >
-      {/* Screenshot area — ~200px height */}
-      <div
-        className={`relative h-[200px] bg-gradient-to-br ${project.screenshotBg} border-b border-white/[0.05] flex flex-col items-center justify-center gap-2 overflow-hidden`}
-      >
-        {/* Place screenshot at /assets/projects/[project-slug]/screenshot.png */}
-        <span className="text-4xl opacity-40">{project.icon}</span>
-        <span className="text-xs text-slate-600 font-mono">App Screenshot</span>
-        <span className="text-[10px] text-slate-700 font-mono">
-          /assets/projects/{project.slug}/screenshot.png
-        </span>
-        {/* Subtle grid overlay */}
-        <div
-          className="absolute inset-0 opacity-[0.04] pointer-events-none"
-          style={{
-            backgroundImage:
-              "linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px)",
-            backgroundSize: "20px 20px",
-          }}
-        />
-      </div>
+      <Carousel screenshots={project.screenshots} name={project.name} />
 
-      {/* Card content below the image */}
       <div className="p-6 flex flex-col flex-1">
-        {/* Tag + icon row */}
         <div className="flex items-center justify-between mb-3">
-          <span className="text-xs font-medium text-slate-500">{project.tag}</span>
-          <span className="text-xl">{project.icon}</span>
+          <span className="text-xs font-medium text-[var(--text-3)]">{project.tag}</span>
         </div>
-
-        {/* Name */}
-        <h3 className="text-xl font-bold text-white mb-1.5 group-hover:text-cyan-300 transition-colors duration-200">
+        <h3 className="text-xl font-bold text-[var(--text-1)] mb-1.5 group-hover:text-[var(--accent)] transition-colors duration-200">
           {project.name}
         </h3>
-        <p className="text-sm font-medium text-slate-400 mb-3">{project.tagline}</p>
-        <p className="text-sm text-slate-500 leading-relaxed flex-1 mb-5">{project.desc}</p>
-
-        {/* Tech */}
+        <p className="text-sm font-medium text-[var(--text-2)] mb-3">{project.tagline}</p>
+        <p className="text-sm text-[var(--text-2)] leading-relaxed flex-1 mb-5">{project.desc}</p>
         <div className="flex flex-wrap gap-2 mb-5">
           {project.tech.map((t) => (
-            <span
-              key={t}
-              className="px-2.5 py-1 rounded-md text-xs font-medium bg-white/[0.04] border border-white/[0.07] text-slate-400"
-            >
+            <span key={t} className="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-900 dark:text-slate-100">
               {t}
             </span>
           ))}
         </div>
-
-        {/* GitHub link */}
-        <a
-          href={project.github}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex items-center gap-1.5 text-xs font-medium text-slate-400 hover:text-white transition-colors duration-200 w-fit"
-        >
-          <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
-            <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
-          </svg>
+        <a href={project.github} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-xs font-medium text-[var(--text-2)] hover:text-[var(--accent)] transition-colors duration-200 w-fit">
+          <ExternalLink size={14} />
           View on GitHub
         </a>
       </div>
@@ -125,7 +146,7 @@ export default function Projects() {
   const isInView = useInView(ref, { once: true, margin: "-80px" });
 
   return (
-    <section id="projects" ref={ref} className="py-24 relative">
+    <section id="projects" ref={ref} className="py-24 relative bg-[var(--bg-subtle)]">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -133,11 +154,9 @@ export default function Projects() {
           transition={{ duration: 0.5 }}
           className="mb-14"
         >
-          <div className="text-xs font-semibold text-cyan-500 uppercase tracking-widest mb-3">
-            Projects
-          </div>
-          <h2 className="section-title text-white mb-3">Things I&apos;ve Built</h2>
-          <p className="text-slate-400 max-w-xl">
+          <div className="text-xs font-semibold text-[var(--accent-text)] uppercase tracking-widest mb-3">Projects</div>
+          <h2 className="section-title text-[var(--text-1)] mb-3">Things I&apos;ve Built</h2>
+          <p className="text-[var(--text-2)] max-w-xl">
             A selection of personal and open-source projects spanning mobile apps, AI integrations, and full-stack platforms.
           </p>
         </motion.div>
@@ -154,15 +173,8 @@ export default function Projects() {
           transition={{ delay: 0.4 }}
           className="mt-10 text-center"
         >
-          <a
-            href="https://github.com/SaadAhmad04"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-sm text-slate-500 hover:text-cyan-400 transition-colors duration-200"
-          >
-            <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
-            </svg>
+          <a href="https://github.com/SaadAhmad04" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm text-[var(--text-3)] hover:text-[var(--accent)] transition-colors duration-200">
+            <ExternalLink size={16} />
             See all projects on GitHub →
           </a>
         </motion.div>

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import AIChatbot from "@/components/AIChatbot";
+import ThemeProvider from "@/components/ThemeProvider";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -38,10 +39,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} scroll-smooth`}>
-      <body className="min-h-screen bg-[#0a0a0f] text-slate-200 antialiased">
-        {children}
-        <AIChatbot />
+    <html lang="en" className={inter.variable} suppressHydrationWarning>
+      <body className="min-h-screen antialiased transition-colors duration-300">
+        <ThemeProvider>
+          {children}
+          <AIChatbot />
+        </ThemeProvider>
       </body>
     </html>
   );
