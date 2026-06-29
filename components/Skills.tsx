@@ -8,26 +8,36 @@ const skillCategories = [
   {
     label: "Backend",
     Icon: Server,
+    iconCls: "text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30",
+    tagCls: "border-blue-400 text-blue-600 dark:text-blue-400",
     skills: ["Java", "Spring Boot", "Node.js", "REST APIs", "Microservices", "Distributed Systems"],
   },
   {
     label: "Cross-Platform",
     Icon: Smartphone,
+    iconCls: "text-purple-600 dark:text-purple-400 bg-purple-50 dark:bg-purple-900/30",
+    tagCls: "border-purple-400 text-purple-600 dark:text-purple-400",
     skills: ["Flutter", "Android", "Web"],
   },
   {
     label: "Data & Cloud",
     Icon: Database,
+    iconCls: "text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-900/30",
+    tagCls: "border-emerald-400 text-emerald-600 dark:text-emerald-400",
     skills: ["PostgreSQL", "MySQL", "Firebase", "Supabase", "Azure"],
   },
   {
     label: "DevOps",
     Icon: GitBranch,
+    iconCls: "text-orange-600 dark:text-orange-400 bg-orange-50 dark:bg-orange-900/30",
+    tagCls: "border-orange-400 text-orange-600 dark:text-orange-400",
     skills: ["Git", "Jenkins", "Docker", "SonarQube", "CI/CD", "Jira"],
   },
   {
     label: "AI & GenAI",
     Icon: Brain,
+    iconCls: "text-cyan-600 dark:text-cyan-400 bg-cyan-50 dark:bg-cyan-900/30",
+    tagCls: "border-cyan-400 text-cyan-600 dark:text-cyan-400",
     skills: ["LLM Integration", "Claude API", "FastAPI", "Agentic AI", "MCP"],
   },
 ];
@@ -63,8 +73,8 @@ export default function Skills({ standalone = true }: Props) {
             className="rounded-2xl border border-gray-200 dark:border-[var(--border)] bg-white dark:bg-[var(--bg-card)] p-5 shadow-sm hover:shadow-md transition-all duration-200"
           >
             <div className="flex items-center gap-2.5 mb-3">
-              <div className="w-8 h-8 rounded-lg flex items-center justify-center bg-cyan-50 dark:bg-cyan-900/30">
-                <cat.Icon size={16} className="text-cyan-600 dark:text-cyan-400" />
+              <div className={`w-8 h-8 rounded-lg flex items-center justify-center ${cat.iconCls}`}>
+                <cat.Icon size={16} />
               </div>
               <h3 className="font-semibold text-gray-900 dark:text-[var(--text-1)] text-sm">{cat.label}</h3>
             </div>
@@ -75,7 +85,7 @@ export default function Skills({ standalone = true }: Props) {
                   initial={{ opacity: 0, scale: 0.85 }}
                   animate={isInView ? { opacity: 1, scale: 1 } : {}}
                   transition={{ delay: i * 0.08 + si * 0.04 }}
-                  className="px-3 py-1.5 rounded-md text-xs font-medium border bg-gray-100 dark:bg-slate-700 border-gray-200 dark:border-slate-600 text-gray-800 dark:text-slate-200"
+                  className={`px-3 py-1 rounded-full text-xs font-medium border bg-transparent ${cat.tagCls}`}
                 >
                   {skill}
                 </motion.span>

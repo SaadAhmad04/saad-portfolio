@@ -10,24 +10,24 @@ const publications = [
     venue: "International Conference on Intellectual Property and Technological Innovations",
     year: "2024",
     type: "Conference Paper",
+    typeCls: "border-purple-400 text-purple-600 dark:text-purple-400",
     tag: "Cybersecurity",
+    tagCls: "border-red-400 text-red-600 dark:text-red-400",
     abstract:
       "Proposes a cryptographic framework for strengthening social media platform defences — addressing identity verification, content integrity, and end-to-end encryption mechanisms to counter modern threat vectors.",
     link: "https://e-sarthi.lpcps.org.in/uploads/ResearchDocument/2024/1/1065/18.AFREEN_SIDDIQUI.pdf",
-    accentCls: "border-blue-400/30 dark:border-blue-400/20",
-    tagCls: "bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 border-slate-300 dark:border-slate-600",
   },
   {
     title: "Unravelling the Data Analytics Landscape: A Comprehensive Review of Methods, Types, and Applications",
     venue: "IRJMETS — International Research Journal of Modernization in Engineering Technology and Science",
     year: "2023",
     type: "Journal Article",
+    typeCls: "border-blue-400 text-blue-600 dark:text-blue-400",
     tag: "Data Analytics",
+    tagCls: "border-emerald-400 text-emerald-600 dark:text-emerald-400",
     abstract:
       "An exploratory overview of the data analytics ecosystem — covering descriptive, diagnostic, predictive, and prescriptive analytics — with practical applications in modern enterprise environments.",
     link: "https://www.irjmets.com/uploadedfiles/paper/issue_12_december_2023/47788/final/fin_irjmets1703762625.pdf",
-    accentCls: "border-sky-400/30 dark:border-sky-400/20",
-    tagCls: "bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 border-slate-300 dark:border-slate-600",
   },
 ];
 
@@ -57,18 +57,18 @@ export default function Publications({ standalone = true }: Props) {
             initial={{ opacity: 0, y: 20 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.5, delay: i * 0.12 }}
-            className={`rounded-2xl border ${pub.accentCls} bg-[var(--bg-card)] p-5 shadow-sm hover:shadow-md transition-shadow duration-200`}
+            className="rounded-2xl border border-gray-200 dark:border-[var(--border)] bg-white dark:bg-[var(--bg-card)] p-5 shadow-sm hover:shadow-md transition-shadow duration-200"
           >
             <div className="flex flex-wrap items-center gap-2 mb-3">
-              <span className="px-2.5 py-1 rounded-md text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 border border-slate-300 dark:border-slate-600">
+              <span className={`px-3 py-1 rounded-full text-xs font-semibold border bg-transparent ${pub.typeCls}`}>
                 {pub.type}
               </span>
-              <span className={`px-2.5 py-1 rounded-md text-xs font-medium border ${pub.tagCls}`}>
+              <span className={`px-3 py-1 rounded-full text-xs font-medium border bg-transparent ${pub.tagCls}`}>
                 {pub.tag}
               </span>
               <span className="text-xs text-[var(--text-3)] ml-auto">{pub.year}</span>
             </div>
-            <h3 className="text-sm font-bold text-[var(--text-1)] mb-2 leading-snug">{pub.title}</h3>
+            <h3 className="text-sm font-bold text-gray-900 dark:text-[var(--text-1)] mb-2 leading-snug">{pub.title}</h3>
             <p className="text-xs text-[var(--accent-text)] mb-2">{pub.venue}</p>
             <p className="text-xs text-[var(--text-2)] leading-relaxed mb-4">{pub.abstract}</p>
             <a
