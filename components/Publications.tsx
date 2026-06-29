@@ -2,28 +2,31 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
+import { ExternalLink } from "lucide-react";
 
 const publications = [
   {
-    title: "Unravelling the Data Analytics Landscape",
-    venue: "IRJMETS — International Research Journal of Modernization in Engineering Technology and Science",
-    year: "2023",
-    type: "Journal Article",
+    title: "CryptoGuard: Fortifying Social Media Defences Against Deepfake Onslaughts Through Cutting-Edge Cryptographic Modalities",
+    venue: "International Conference on Intellectual Property and Technological Innovations",
+    year: "2024",
+    type: "Conference Paper",
+    tag: "Cybersecurity",
     abstract:
-      "An exploratory overview of the data analytics ecosystem — covering descriptive, diagnostic, predictive, and prescriptive analytics — with practical applications in modern enterprise environments.",
-    accentCls: "border-sky-400/30 dark:border-sky-400/20",
-    tag: "Data Analytics",
+      "Proposes a cryptographic framework for strengthening social media platform defences — addressing identity verification, content integrity, and end-to-end encryption mechanisms to counter modern threat vectors.",
+    link: "https://e-sarthi.lpcps.org.in/uploads/ResearchDocument/2024/1/1065/18.AFREEN_SIDDIQUI.pdf",
+    accentCls: "border-blue-400/30 dark:border-blue-400/20",
     tagCls: "bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 border-slate-300 dark:border-slate-600",
   },
   {
-    title: "CryptoGuard: Fortifying Social Media Defences Against Modern Threats",
-    venue: "International Conference on Emerging Technologies and Innovations",
-    year: "2024",
-    type: "Conference Paper",
+    title: "Unravelling the Data Analytics Landscape: A Comprehensive Review of Methods, Types, and Applications",
+    venue: "IRJMETS — International Research Journal of Modernization in Engineering Technology and Science",
+    year: "2023",
+    type: "Journal Article",
+    tag: "Data Analytics",
     abstract:
-      "Proposes a cryptographic framework for strengthening social media platform defences — addressing identity verification, content integrity, and end-to-end encryption mechanisms to counter modern threat vectors.",
-    accentCls: "border-blue-400/30 dark:border-blue-400/20",
-    tag: "Cybersecurity",
+      "An exploratory overview of the data analytics ecosystem — covering descriptive, diagnostic, predictive, and prescriptive analytics — with practical applications in modern enterprise environments.",
+    link: "https://www.irjmets.com/uploadedfiles/paper/issue_12_december_2023/47788/final/fin_irjmets1703762625.pdf",
+    accentCls: "border-sky-400/30 dark:border-sky-400/20",
     tagCls: "bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 border-slate-300 dark:border-slate-600",
   },
 ];
@@ -67,7 +70,16 @@ export default function Publications({ standalone = true }: Props) {
             </div>
             <h3 className="text-sm font-bold text-[var(--text-1)] mb-2 leading-snug">{pub.title}</h3>
             <p className="text-xs text-[var(--accent-text)] mb-2">{pub.venue}</p>
-            <p className="text-xs text-[var(--text-2)] leading-relaxed">{pub.abstract}</p>
+            <p className="text-xs text-[var(--text-2)] leading-relaxed mb-4">{pub.abstract}</p>
+            <a
+              href={pub.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--accent-text)] hover:text-[var(--accent)] transition-colors duration-200"
+            >
+              View Paper
+              <ExternalLink size={12} />
+            </a>
           </motion.div>
         ))}
       </div>

@@ -86,10 +86,6 @@ export default function AgenticEngineering() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          {/* <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold border border-[var(--accent)]/30 bg-[var(--accent-soft)] text-[var(--accent-text)] mb-6 uppercase tracking-widest">
-            <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent)] animate-pulse" />
-            EPAM Systems · Current Work
-          </div> */}
           <h2 className="text-3xl sm:text-4xl font-bold text-[var(--text-1)] mb-5 tracking-tight">
             AI-Native Software Engineering
           </h2>

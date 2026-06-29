@@ -8,46 +8,26 @@ const skillCategories = [
   {
     label: "Backend",
     Icon: Server,
-    colorCls: "border-sky-400/30 dark:border-sky-400/20",
-    iconBg: "bg-sky-100 dark:bg-sky-900/30",
-    iconColor: "text-sky-600 dark:text-sky-400",
-    tagCls: "bg-slate-100 dark:bg-slate-800 border-slate-300 dark:border-slate-600 text-slate-900 dark:text-slate-100",
     skills: ["Java", "Spring Boot", "Node.js", "REST APIs", "Microservices", "Distributed Systems"],
   },
   {
     label: "Cross-Platform",
     Icon: Smartphone,
-    colorCls: "border-blue-400/30 dark:border-blue-400/20",
-    iconBg: "bg-blue-100 dark:bg-blue-900/30",
-    iconColor: "text-blue-600 dark:text-blue-400",
-    tagCls: "bg-slate-100 dark:bg-slate-800 border-slate-300 dark:border-slate-600 text-slate-900 dark:text-slate-100",
     skills: ["Flutter", "Android", "Web"],
   },
   {
     label: "Data & Cloud",
     Icon: Database,
-    colorCls: "border-violet-400/30 dark:border-violet-400/20",
-    iconBg: "bg-violet-100 dark:bg-violet-900/30",
-    iconColor: "text-violet-600 dark:text-violet-400",
-    tagCls: "bg-slate-100 dark:bg-slate-800 border-slate-300 dark:border-slate-600 text-slate-900 dark:text-slate-100",
     skills: ["PostgreSQL", "MySQL", "Firebase", "Supabase", "Azure"],
   },
   {
     label: "DevOps",
     Icon: GitBranch,
-    colorCls: "border-emerald-400/30 dark:border-emerald-400/20",
-    iconBg: "bg-emerald-100 dark:bg-emerald-900/30",
-    iconColor: "text-emerald-600 dark:text-emerald-400",
-    tagCls: "bg-slate-100 dark:bg-slate-800 border-slate-300 dark:border-slate-600 text-slate-900 dark:text-slate-100",
     skills: ["Git", "Jenkins", "Docker", "SonarQube", "CI/CD", "Jira"],
   },
   {
     label: "AI & GenAI",
     Icon: Brain,
-    colorCls: "border-pink-400/30 dark:border-pink-400/20",
-    iconBg: "bg-pink-100 dark:bg-pink-900/30",
-    iconColor: "text-pink-600 dark:text-pink-400",
-    tagCls: "bg-slate-100 dark:bg-slate-800 border-slate-300 dark:border-slate-600 text-slate-900 dark:text-slate-100",
     skills: ["LLM Integration", "Claude API", "FastAPI", "Agentic AI", "MCP"],
   },
 ];
@@ -80,13 +60,13 @@ export default function Skills({ standalone = true }: Props) {
             initial={{ opacity: 0, y: 20 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.4, delay: i * 0.08 }}
-            className={`rounded-2xl border ${cat.colorCls} bg-[var(--bg-card)] p-5 hover:shadow-md transition-all duration-200 shadow-sm`}
+            className="rounded-2xl border border-gray-200 dark:border-[var(--border)] bg-white dark:bg-[var(--bg-card)] p-5 shadow-sm hover:shadow-md transition-all duration-200"
           >
             <div className="flex items-center gap-2.5 mb-3">
-              <div className={`w-8 h-8 rounded-lg flex items-center justify-center ${cat.iconBg}`}>
-                <cat.Icon size={16} className={cat.iconColor} />
+              <div className="w-8 h-8 rounded-lg flex items-center justify-center bg-cyan-50 dark:bg-cyan-900/30">
+                <cat.Icon size={16} className="text-cyan-600 dark:text-cyan-400" />
               </div>
-              <h3 className="font-semibold text-[var(--text-1)] text-sm">{cat.label}</h3>
+              <h3 className="font-semibold text-gray-900 dark:text-[var(--text-1)] text-sm">{cat.label}</h3>
             </div>
             <div className="flex flex-wrap gap-2">
               {cat.skills.map((skill, si) => (
@@ -95,7 +75,7 @@ export default function Skills({ standalone = true }: Props) {
                   initial={{ opacity: 0, scale: 0.85 }}
                   animate={isInView ? { opacity: 1, scale: 1 } : {}}
                   transition={{ delay: i * 0.08 + si * 0.04 }}
-                  className={`px-3 py-1.5 rounded-md text-xs font-medium border ${cat.tagCls}`}
+                  className="px-3 py-1.5 rounded-md text-xs font-medium border bg-gray-100 dark:bg-slate-700 border-gray-200 dark:border-slate-600 text-gray-800 dark:text-slate-200"
                 >
                   {skill}
                 </motion.span>
