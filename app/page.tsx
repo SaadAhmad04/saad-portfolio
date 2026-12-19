@@ -54,7 +54,7 @@ export default function Home() {
       <footer className="border-t border-white/5 py-8 text-center text-sm text-slate-500">
         <p>
           Built by{" "}
-          <span className="text-cyan-400 font-medium">Saad Ahmad</span> — 2026
+          <span className="text-cyan-400 font-medium">Saad Ahmad</span>
         </p>
       </footer>
     </>
