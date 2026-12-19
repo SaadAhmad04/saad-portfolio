@@ -9,6 +9,7 @@ const techBadges = [
 ];
 
 const highlights = [
+  { label: "Performance", desc: "Achieved p99 read latency under 10ms and write latency under 20ms under production load" },
   { label: "Consistent Hashing", desc: "Virtual node ring ensures balanced data distribution and minimal key remapping on node changes" },
   { label: "Fault Tolerance", desc: "Automatic failover with replica promotion when a primary node becomes unreachable" },
   { label: "Quorum Replication", desc: "Write quorum of N/2+1 guarantees durability; read quorum enables strong consistency" },
@@ -31,7 +32,7 @@ export default function FeaturedWork() {
         >
           <div className="text-xs font-semibold text-[var(--accent-text)] uppercase tracking-widest mb-3">Featured Work</div>
           <h2 className="section-title text-[var(--text-1)] mb-4">Distributed In-Memory Caching System</h2>
-          <p className="text-[var(--text-2)] text-base">@ EPAM Systems — Production-grade distributed cache built from first principles</p>
+          <p className="text-[var(--text-2)] text-base">@ EPAM Systems - Production-grade distributed cache built from first principles</p>
         </motion.div>
 
         {/* Description + bullets */}

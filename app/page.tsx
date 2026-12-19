@@ -22,7 +22,7 @@ export default function Home() {
         <Projects />
 
         {/* Skills (55%) + Publications (45%) side by side on desktop */}
-        <section className="py-0">
+        <section id="skills-section" className="py-0">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <div className="flex flex-col lg:flex-row gap-0 lg:gap-12 py-24">
               <div className="lg:w-[55%]">
@@ -36,11 +36,11 @@ export default function Home() {
         </section>
 
         {/* Achievements (55%) + Education (45%) side by side on desktop */}
-        <section className="py-0 border-t border-white/5">
+        <section id="background" className="py-0 border-t border-white/5">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <div className="flex flex-col lg:flex-row gap-0 lg:gap-12 py-24">
               <div className="lg:w-[55%]">
-                <Achievements standalone={false} />
+                <Achievements standalone={false} showCertifications={false} showScholarships={true} />
               </div>
               <div className="lg:w-[45%] border-t border-white/5 lg:border-t-0 lg:border-l lg:border-white/5 pt-16 lg:pt-0 lg:pl-12">
                 <Education standalone={false} />

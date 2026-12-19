@@ -11,7 +11,7 @@ const links = [
   { label: "Work", href: "#featured-work" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
-  { label: "Research", href: "#publications" },
+  { label: "Background", href: "#background" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -53,7 +53,7 @@ export default function Navbar() {
       if (!el) continue;
       const obs = new IntersectionObserver(
         ([entry]) => { ratios[id] = entry.intersectionRatio; pick(); },
-        { threshold: Array.from({ length: 21 }, (_, i) => i / 20) }
+        { threshold: Array.from({ length: 21 }, (_, i) => i / 20), rootMargin: "-80px 0px -60% 0px" }
       );
       obs.observe(el);
       observers.push(obs);

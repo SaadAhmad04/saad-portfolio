@@ -54,7 +54,7 @@ export default function Contact() {
             <span className="text-[var(--border-soft)] hidden sm:block">·</span>
             <span className="flex items-center gap-1.5 text-sm text-[var(--text-3)]">
               <MapPin size={14} className="text-[var(--accent-text)]" />
-              Hyderabad, India
+              Pune, India
             </span>
           </motion.div>
 

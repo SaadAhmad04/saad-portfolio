@@ -6,39 +6,46 @@ import { Server, Smartphone, Database, GitBranch, Brain } from "lucide-react";
 
 const skillCategories = [
   {
-    label: "Backend",
+    label: "Backend & Distributed Systems",
     Icon: Server,
     iconCls: "text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30",
     tagCls: "border-blue-400 text-blue-600 dark:text-blue-400",
-    skills: ["Java", "Spring Boot", "Node.js", "REST APIs", "Microservices", "Distributed Systems"],
+    skills: ["Java", "Python", "Dart", "Spring Boot", "FastAPI", "Node.js", "REST APIs", "Microservices", "Distributed Systems"],
   },
   {
-    label: "Cross-Platform",
-    Icon: Smartphone,
-    iconCls: "text-purple-600 dark:text-purple-400 bg-purple-50 dark:bg-purple-900/30",
-    tagCls: "border-purple-400 text-purple-600 dark:text-purple-400",
-    skills: ["Flutter", "Android", "Web"],
-  },
-  {
-    label: "Data & Cloud",
-    Icon: Database,
-    iconCls: "text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-900/30",
-    tagCls: "border-emerald-400 text-emerald-600 dark:text-emerald-400",
-    skills: ["PostgreSQL", "MySQL", "Firebase", "Supabase", "Azure"],
-  },
-  {
-    label: "DevOps",
-    Icon: GitBranch,
-    iconCls: "text-orange-600 dark:text-orange-400 bg-orange-50 dark:bg-orange-900/30",
-    tagCls: "border-orange-400 text-orange-600 dark:text-orange-400",
-    skills: ["Git", "Jenkins", "Docker", "SonarQube", "CI/CD", "Jira"],
-  },
-  {
-    label: "AI & GenAI",
+    label: "AI & LLM Integration",
     Icon: Brain,
     iconCls: "text-cyan-600 dark:text-cyan-400 bg-cyan-50 dark:bg-cyan-900/30",
     tagCls: "border-cyan-400 text-cyan-600 dark:text-cyan-400",
-    skills: ["LLM Integration", "Claude API", "FastAPI", "Agentic AI", "MCP"],
+    skills: ["Agentic AI", "MCP", "Prompt Engineering", "Azure AI Search", "Azure OpenAI", "RAG Systems"],
+  },
+  {
+    label: "Mobile & Cross-Platform",
+    Icon: Smartphone,
+    iconCls: "text-purple-600 dark:text-purple-400 bg-purple-50 dark:bg-purple-900/30",
+    tagCls: "border-purple-400 text-purple-600 dark:text-purple-400",
+    skills: ["Flutter", "Firebase", "Supabase", "Android"],
+  },
+  {
+    label: "Cloud & Infrastructure",
+    Icon: Database,
+    iconCls: "text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-900/30",
+    tagCls: "border-emerald-400 text-emerald-600 dark:text-emerald-400",
+    skills: ["Azure", "Azure Managed Redis", "Docker", "Ansible"],
+  },
+  {
+    label: "Databases & Storage",
+    Icon: Database,
+    iconCls: "text-slate-600 dark:text-slate-400 bg-slate-50 dark:bg-slate-900/30",
+    tagCls: "border-slate-400 text-slate-600 dark:text-slate-400",
+    skills: ["PostgreSQL", "Storage Queues"],
+  },
+  {
+    label: "DevOps & Tools",
+    Icon: GitBranch,
+    iconCls: "text-orange-600 dark:text-orange-400 bg-orange-50 dark:bg-orange-900/30",
+    tagCls: "border-orange-400 text-orange-600 dark:text-orange-400",
+    skills: ["Git", "GitLab", "Jenkins", "CI/CD", "SonarQube", "Grafana", "Loki", "pytest", "Jira"],
   },
 ];
 

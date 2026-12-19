@@ -6,44 +6,62 @@ import { useRef } from "react";
 const experiences = [
   {
     company: "EPAM Systems",
-    role: "Jr. Software Engineer",
-    period: "Jan 2026 – Present",
-    location: "Hyderabad, India",
+    role: "Software Engineer",
+    period: "Sept 2026 - Present",
+    location: "Pune, India",
     cardCls: "border-sky-400/30 dark:border-sky-400/20",
     dotCls: "bg-sky-500",
     lineCls: "from-sky-500/40",
     current: true,
+    subtitle: "Smart Search Service · Client: UBS",
     points: [
-      "Working on multi-agent AI framework to automate SDLC phases using specialized Claude-powered agents",
-      "Building and maintaining a distributed in-memory caching system with consistent hashing and quorum replication",
-      "Implementing MCP server integrations for Jenkins, Jira, SonarQube, and Confluence",
-      "Contributing to CI/CD pipeline design and maintenance using Jenkins on Azure infrastructure",
-      "Collaborating in Agile ceremonies — sprint planning, standups, retrospectives, and demo sessions",
+      "Contributing to conversational AI-powered search system built with Python and FastAPI, delivering intelligent search results, AI-generated answers, and context-aware information retrieval",
+      "Completed end-to-end migration of search endpoint between backend stacks, covering analysis, implementation, integration testing, and rollout across multiple dependent services",
+      "Integrated reusable cache client migrating from database-backed storage to in-memory cache using Azure Managed Redis",
+      "Automated cloud service provisioning using Ansible playbooks for CI/CD workflows and implemented E2E test automation for API validation",
+      "Working with Azure AI Search, Azure OpenAI, and queue-based request orchestration for scalable search architecture",
     ],
-    skills: ["Java", "Spring Boot", "Multi-Agent AI", "Jenkins", "Azure", "MCP"],
+    skills: ["Python", "FastAPI", "Azure AI Search", "Azure OpenAI", "Ansible", "Redis"],
+  },
+  {
+    company: "EPAM Systems",
+    role: "Software Engineer",
+    period: "Jan 2026 - June 2026",
+    location: "Hyderabad, India",
+    cardCls: "border-blue-400/30 dark:border-blue-400/20",
+    dotCls: "bg-blue-500",
+    lineCls: "from-blue-500/30",
+    current: false,
+    subtitle: "Internal Project: EdgeFabric",
+    points: [
+      "Developed multi-node distributed caching system using Java and Spring Boot, implementing consistent hashing for load distribution, peer-to-peer failure detection, and quorum-based replication",
+      "Built and integrated backend services including load balancer, cache nodes, and service registry with REST APIs and event-driven communication for real-time cluster state management",
+      "Contributed to AI-native SDLC automation framework using orchestrated Claude-powered agents; built AgentOps observability layer with Loki log polling and Grafana alerting",
+      "Enhanced Jenkins pipelines with containerization steps for image management and Azure VM deployment, integrated MCP servers (Jenkins, Jira, SonarQube, Confluence) for tool-calling from agent workflows",
+    ],
+    skills: ["Java", "Spring Boot", "Multi-Agent AI", "Jenkins", "Azure", "MCP", "Grafana", "Loki"],
   },
   {
     company: "Urbanfeat Technologies",
     role: "Software Developer",
-    period: "Mar 2024 – Dec 2025",
+    period: "Mar 2024 - Dec 2025",
     location: "Lucknow, India",
     cardCls: "border-blue-400/30 dark:border-blue-400/20",
     dotCls: "bg-blue-500",
     lineCls: "from-blue-500/30",
     current: false,
     points: [
-      "Developed CRM platform features — lead management, pipeline tracking, and team collaboration modules",
+      "Developed CRM platform with lead management, pipeline tracking, and team collaboration modules",
       "Built RESTful APIs with Node.js and Express serving multiple client applications",
       "Designed and optimized PostgreSQL schemas for relational data models under production load",
       "Integrated WhatsApp Business API for automated customer communication workflows",
-      "Led end-to-end feature delivery from requirements to deployment across two product verticals",
     ],
     skills: ["Node.js", "PostgreSQL", "REST APIs", "WhatsApp API", "Flutter", "CRM"],
   },
   {
     company: "Softflew Technologies",
     role: "Flutter Intern",
-    period: "Dec 2023 – Feb 2024",
+    period: "Dec 2023 - Feb 2024",
     location: "Lucknow, India",
     cardCls: "border-violet-400/30 dark:border-violet-400/20",
     dotCls: "bg-violet-500",
@@ -81,7 +99,7 @@ export default function Experience() {
           <div className="space-y-10">
             {experiences.map((exp, i) => (
               <motion.div
-                key={exp.company}
+                key={`${exp.company}-${exp.period}`}
                 initial={{ opacity: 0, x: -20 }}
                 animate={isInView ? { opacity: 1, x: 0 } : {}}
                 transition={{ duration: 0.5, delay: i * 0.12 }}
@@ -101,6 +119,9 @@ export default function Experience() {
                         )}
                       </div>
                       <div className="text-base font-medium text-[var(--text-2)]">{exp.role}</div>
+                      {exp.subtitle && (
+                        <div className="text-sm text-[var(--text-3)] mt-0.5">{exp.subtitle}</div>
+                      )}
                     </div>
                     <div className="text-right text-sm text-[var(--text-3)]">
                       <div className="font-medium text-[var(--text-2)]">{exp.period}</div>

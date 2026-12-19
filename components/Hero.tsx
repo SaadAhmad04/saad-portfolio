@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { Server, Brain, Smartphone } from "lucide-react";
+import { Server, Brain, Search } from "lucide-react";
 
 const ease = [0.22, 0.03, 0.26, 1] as const;
 
@@ -23,9 +23,9 @@ function fadeIn(delay: number) {
 }
 
 const highlights = [
-  { Icon: Server,     title: "Backend & Distributed Systems", subtitle: "Java, Spring Boot, Microservices" },
-  { Icon: Brain,      title: "AI-Native Engineering",         subtitle: "Multi-Agent SDLC, MCP, LLM Orchestration" },
-  { Icon: Smartphone, title: "Cross-Platform Products",       subtitle: "Flutter Apps, Real-time Systems, APIs" },
+  { Icon: Server, title: "Backend & Distributed Systems", subtitle: "Java, Spring Boot, Python, Microservices" },
+  { Icon: Search, title: "Production AI Search",          subtitle: "Azure AI, RAG Systems, Intelligent Retrieval" },
+  { Icon: Brain,  title: "AI-Native Engineering",         subtitle: "Multi-Agent SDLC, MCP, LLM Orchestration" },
 ];
 
 export default function Hero() {
@@ -74,12 +74,14 @@ export default function Hero() {
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium border border-[var(--border)] bg-[var(--bg-card)] text-[var(--text-2)] mb-9"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0" />
-              Currently at EPAM Systems · Hyderabad, India
+              Currently at EPAM Systems · Pune, India
             </motion.div>
 
             <motion.div {...fadeUp(0.35)} className="flex flex-wrap items-center justify-center lg:justify-start gap-3">
               <a
-                href="#"
+                href="/resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold text-sm bg-[var(--accent)] text-white shadow-lg hover:opacity-90 hover:scale-105 transition-all duration-200"
               >
                 <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
@@ -115,23 +117,23 @@ export default function Hero() {
           {/* ── RIGHT ── */}
           <div className="flex-1 flex flex-col gap-6">
             <motion.p {...fadeUp(0.2)} className="text-lg text-[var(--text-2)] leading-relaxed">
-              Software Engineer building scalable distributed backends and AI-native development
-              frameworks at EPAM Systems. I design multi-agent systems that automate the software
-              development lifecycle, build fault-tolerant caching architectures with Java and Spring
-              Boot, and develop cross-platform applications with Flutter. Previously delivered
-              production CRM platforms with real-time integrations and optimized backend systems.
+              Software Engineer specializing in AI-integrated backend systems and distributed architectures
+              at EPAM Systems. Currently building production search services for UBS using Python, FastAPI,
+              and Azure AI, delivering intelligent search results and AI-generated answers. Previously
+              developed distributed in-memory caching systems with Java and Spring Boot, multi-agent SDLC
+              frameworks, and production CRM platforms with real-time integrations.
             </motion.p>
 
             <motion.div {...fadeUp(0.32)} className="grid grid-cols-1 sm:grid-cols-3 gap-3">
               {highlights.map(({ Icon, title, subtitle }) => (
                 <div
                   key={title}
-                  className="rounded-xl bg-[var(--bg-card)] border border-[var(--border)] p-5 hover:border-[var(--accent)]/40 hover:shadow-md transition-all duration-200 shadow-sm"
+                  className="rounded-xl bg-[var(--bg-card)] border border-[var(--border)] p-5 hover:border-[var(--accent)]/40 hover:shadow-md transition-all duration-200 shadow-sm text-center"
                 >
-                  <div className="mb-3 inline-flex items-center justify-center w-10 h-10 rounded-full bg-[var(--accent-soft)]">
-                    <Icon size={20} className="text-[var(--accent)]" />
+                  <div className="mb-4 inline-flex items-center justify-center w-11 h-11 rounded-full bg-[var(--accent-soft)]">
+                    <Icon size={22} className="text-[var(--accent)]" />
                   </div>
-                  <div className="text-base font-semibold text-[var(--text-1)] mb-1.5 leading-snug">{title}</div>
+                  <div className="text-base font-semibold text-[var(--text-1)] mb-2 leading-snug">{title}</div>
                   <div className="text-sm text-[var(--text-2)] leading-relaxed">{subtitle}</div>
                 </div>
               ))}
