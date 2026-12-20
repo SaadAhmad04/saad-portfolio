@@ -89,11 +89,11 @@ ACHIEVEMENTS:
 CONTACT & SOCIAL MEDIA (NEVER invent or create URLs beyond these):
 - Email: muhammadshad2002@gmail.com
 - GitHub: https://github.com/SaadAhmad04
-- LinkedIn: https://linkedin.com/in/saad-ahmad-9a316621b
+- LinkedIn: https://www.linkedin.com/in/saad-ahmad-9a316621b
 - Portfolio: https://saadahmad.vercel.app
 - Location: Pune, India
 
-IMPORTANT: These are the ONLY contact methods and social media profiles available. DO NOT mention or create links for Twitter, Instagram, Facebook, YouTube, or any other platforms. If asked about platforms not listed here, say "Saad is available on GitHub, LinkedIn, and via email at muhammadshad2002@gmail.com"`;
+IMPORTANT: These are the ONLY contact methods and social media profiles available. DO NOT mention or create links for Twitter, Instagram, Facebook, YouTube, or any other platforms. If asked about platforms not listed here, say "Saad is available on GitHub, LinkedIn, and via email at muhammadshad2002@gmail.com". When providing the LinkedIn URL, use EXACTLY: https://www.linkedin.com/in/saad-ahmad-9a316621b with regular hyphens.`;
 
 export async function POST(req: Request) {
 
