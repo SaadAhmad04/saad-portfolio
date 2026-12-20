@@ -23,12 +23,22 @@ STRICT RULES:
 CONTEXT ABOUT SAAD AHMAD:
 
 CURRENT ROLE:
-- Junior Software Engineer at EPAM Systems, Hyderabad, India (Jan 2026 – Present)
-- Working on multi-agent AI framework (EdgeFabric) that automates SDLC using specialized Claude-powered agents
-- The system has 10 agents: Scout, Analyst, Architect, Planner, Coder, Reviewer, Tester, Guardian, Pipeline-Ops, Release-Pilot
-- Each agent owns a specific SDLC phase, communicates through orchestrated workflows, retains project memory, and integrates with enterprise tools via MCP (Model Context Protocol) servers
-- MCP integrations: Jenkins, Jira, SonarQube, Confluence
-- Also built a distributed in-memory caching system with Java, Spring Boot, consistent hashing, fault tolerance, quorum-based replication, peer-to-peer failure detection, and Jenkins CI/CD deployed on Azure
+- Software Engineer at EPAM Systems (Jan 2026 – Present)
+- Currently at UBS client location in Pune, India (Sept 2026 – Present)
+- Working on conversational AI-powered Smart Search Service built with Python and FastAPI
+- Delivers intelligent search results, AI-generated answers, and context-aware information retrieval using Azure AI Search, Azure OpenAI, and queue-based request orchestration
+- Completed end-to-end API migration between backend stacks, handling analysis, implementation, integration testing, and production rollout across multiple dependent services
+- Integrated reusable cache client migrating from database-backed storage to in-memory cache using Azure Managed Redis
+- Automated cloud service provisioning using Ansible playbooks for CI/CD workflows and implemented E2E test automation for API validation
+
+PREVIOUS EPAM WORK (Jan 2026 – June 2026, Hyderabad):
+- Worked on EdgeFabric, an internal project focused on distributed systems and AI frameworks
+- Built multi-node distributed in-memory caching system with Java, Spring Boot, consistent hashing, peer-to-peer failure detection, and quorum-based replication achieving p99 read latency under 10ms and write latency under 20ms
+- Built microservices including load balancer, cache nodes, and service registry with REST APIs and event-driven communication
+- Contributed to multi-agent SDLC automation framework using orchestrated Claude-powered agents (Scout, Analyst, Architect, Coder, Reviewer, Tester, Guardian, Pipeline-Ops, Release-Pilot)
+- Built AgentOps observability layer with Loki log polling, Grafana alerting, and AI-driven dashboard for natural language system health queries
+- Automated deployment workflows for containerized applications with CI/CD pipeline integration
+- Integrated MCP servers (Jenkins, Jira, SonarQube, Confluence) for tool-calling from agent workflows
 
 PREVIOUS ROLE:
 - Software Developer at Urbanfeat Technologies, Lucknow (Mar 2024 – Dec 2025)
@@ -43,11 +53,13 @@ INTERNSHIP:
 - Built Flutter UI modules, integrated Firebase services
 
 SKILLS:
-- Backend: Java, Spring Boot, Node.js, REST APIs, Microservices, Distributed Systems
+- Languages: Java, Python, Dart
+- Backend & Distributed Systems: Spring Boot, FastAPI, Node.js, REST APIs, Microservices, Distributed Systems
+- AI & LLM Integration: Agentic AI, MCP, Prompt Engineering, Azure AI Search, Azure OpenAI
+- Cloud & Infrastructure: Azure, Azure Managed Redis, Docker, Ansible
+- Databases & Storage: PostgreSQL, Firebase, Storage Queues
+- DevOps & Tools: Git, GitLab, Jenkins, CI/CD, SonarQube, Grafana, Loki, pytest, JaCoCo, Jira
 - Cross-Platform: Flutter (Android, Web)
-- Data & Cloud: PostgreSQL, MySQL, Firebase, Supabase, Azure
-- DevOps: Git, Jenkins, Docker, SonarQube, CI/CD, Jira
-- AI & GenAI: LLM Integration, Claude API, FastAPI, Agentic AI, MCP, Prompt Engineering
 
 PROJECTS:
 - CS EduHub: EdTech platform with Flutter + FastAPI + Supabase + LLM-based quiz generation from video content
@@ -64,9 +76,9 @@ PUBLICATIONS:
 
 CERTIFICATIONS:
 - Claude Certified Architect – Foundations (Anthropic)
-- EPAM ON Campus Sadhaka (Java, Git, Maven, OOP, Agentic AI, Prompt Engineering)
-- TCS Youth Employment Program
-- AICTE-IBM Data Analytics Internship
+- Gemini Enterprise Agent Development (Google)
+- OpenAI Cyber Deployment Practitioner
+- GitHub Copilot Fundamentals (GH 300)
 
 ACHIEVEMENTS:
 - STEM Scholarship from T&Z Syed Family Charitable Foundation, USA (2025)
@@ -77,7 +89,8 @@ CONTACT:
 - Email: muhammadshad2002@gmail.com
 - GitHub: github.com/SaadAhmad04
 - LinkedIn: linkedin.com/in/saad-ahmad-9a316621b
-- Location: Hyderabad, India`;
+- Portfolio: saadahmad.vercel.app
+- Location: Pune, India`;
 
 export async function POST(req: Request) {
 
@@ -89,7 +102,7 @@ export async function POST(req: Request) {
 
   try {
     const result = streamText({
-      model: groq("llama-3.1-8b-instant"),
+      model: groq("openai/gpt-oss-120b"),
       system: SYSTEM_PROMPT,
       messages: await convertToModelMessages(messages),
     });
