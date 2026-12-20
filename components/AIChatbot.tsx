@@ -166,9 +166,27 @@ export default function AIChatbot() {
               )}
 
               {(error || errorMessage) && (
-                <div className="flex justify-start">
-                  <div className="max-w-[82%] rounded-2xl rounded-tl-sm px-3.5 py-2.5 text-sm bg-red-50 dark:bg-red-500/10 border border-red-200 dark:border-red-500/20 text-red-600 dark:text-red-400">
-                    {errorMessage || "Something went wrong. Please try again."}
+                <div className="flex justify-center px-4">
+                  <div className="max-w-[90%] rounded-2xl px-4 py-3.5 bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/20">
+                    <div className="flex items-start gap-2.5">
+                      <div className="flex-shrink-0 w-5 h-5 rounded-full bg-amber-100 dark:bg-amber-500/20 flex items-center justify-center mt-0.5">
+                        <span className="text-amber-600 dark:text-amber-400 text-xs font-semibold">!</span>
+                      </div>
+                      <div className="flex-1">
+                        <div className="text-sm font-semibold text-amber-800 dark:text-amber-300 mb-1">
+                          Limit Reached
+                        </div>
+                        <div className="text-xs text-amber-700 dark:text-amber-400 leading-relaxed mb-2.5">
+                          You've reached the conversation limit. Refresh the page to start a new chat.
+                        </div>
+                        <button
+                          onClick={() => window.location.reload()}
+                          className="text-xs font-medium px-3 py-1.5 rounded-lg bg-amber-600 dark:bg-amber-500 text-white hover:bg-amber-700 dark:hover:bg-amber-600 transition-colors"
+                        >
+                          Refresh Now
+                        </button>
+                      </div>
+                    </div>
                   </div>
                 </div>
               )}
