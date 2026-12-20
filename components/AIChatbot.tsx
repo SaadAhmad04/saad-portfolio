@@ -35,9 +35,16 @@ export default function AIChatbot() {
   const bottomRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
+
   const { messages, sendMessage, status, error } = useChat({
     transport: new DefaultChatTransport({ api: "/api/chat" }),
-    onError: () => {},
+    onError: (err) => {
+      // Extract error message from response
+      if (err.message) {
+        setErrorMessage(err.message);
+      }
+    },
   });
 
   const isLoading = status === "submitted" || status === "streaming";
@@ -53,6 +60,7 @@ export default function AIChatbot() {
   function submit(text: string) {
     if (!text.trim() || isLoading) return;
     setChipsVisible(false);
+    setErrorMessage(null); // Clear previous errors
     sendMessage({ text: text.trim() });
     setInput("");
   }
@@ -157,10 +165,10 @@ export default function AIChatbot() {
                 </div>
               )}
 
-              {error && (
+              {(error || errorMessage) && (
                 <div className="flex justify-start">
                   <div className="max-w-[82%] rounded-2xl rounded-tl-sm px-3.5 py-2.5 text-sm bg-red-50 dark:bg-red-500/10 border border-red-200 dark:border-red-500/20 text-red-600 dark:text-red-400">
-                    Something went wrong. Please try again.
+                    {errorMessage || "Something went wrong. Please try again."}
                   </div>
                 </div>
               )}

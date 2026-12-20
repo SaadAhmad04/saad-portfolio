@@ -96,8 +96,16 @@ export async function POST(req: Request) {
 
   const { messages }: { messages: UIMessage[] } = await req.json();
 
-  if (messages.length > 20) {
-    return new Response("Too many messages in this conversation.", { status: 429 });
+  if (messages.length > 50) {
+    return new Response(
+      JSON.stringify({
+        error: "Conversation limit reached. Please refresh the page to start a new chat session."
+      }),
+      {
+        status: 429,
+        headers: { "Content-Type": "application/json" }
+      }
+    );
   }
 
   try {
