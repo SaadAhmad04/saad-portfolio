@@ -1,0 +1,1359 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-20T04:33:13.782Z",
+    "rangeLabel": "all",
+    "agents": [
+      "claude"
+    ],
+    "projectFilter": "all",
+    "totals": {
+      "sessions": 1,
+      "durationMs": 27376524,
+      "turns": 165,
+      "files": 15,
+      "netLines": 321,
+      "toolCallsTotal": 110,
+      "toolSuccessRate": 98.2,
+      "totalCostUSD": 13.428974790000002,
+      "cacheReadCostUSD": 5.0053155899999995,
+      "pricedSessions": 1
+    },
+    "unpricedModels": [],
+    "estimatedModels": [],
+    "localModels": [],
+    "coverage": [
+      {
+        "agentName": "claude",
+        "total": 1,
+        "priced": 1,
+        "withLog": 1
+      }
+    ],
+    "periodStart": "2026-12-19T08:45:25.884Z",
+    "periodEnd": "2026-12-19T16:21:42.408Z"
+  },
+  "sessions": [
+    {
+      "sessionId": "4c0b4285-e191-4027-94eb-b27c4e251226",
+      "agentName": "claude",
+      "provider": "ai-run-sso",
+      "title": "I am attaching my updated resume, first rate this then we will together update the portfolio - \\documentclass[letterpaper,11pt]{article} \\usepackage{latexsym} \\usepackage[empty]{fullpage} \\usepackage{titlesec} \\usepackage{marvosym} \\usepackage[usenames,dvipsnames]{color} \\usepackage{verbatim} \\usepackage{enumitem} \\usepackage[pdftex]{hyperref} \\hypersetup{ colorlinks=false, pdfborder={0 0 0} } \\usepackage{fancyhdr} \\pagestyle{fancy} \\fancyhf{} \\renewcommand{\\headrulewidth}{0pt} \\renewcommand{\\footrulewidth}{0pt} % Adjusted margins to reclaim vertical and horizontal space \\addtolength{\\oddsidemargin}{-0.425in} \\addtolength{\\evensidemargin}{-0.425in} \\addtolength{\\textwidth}{1.1in} \\addtolength{\\topmargin}{-.95in} \\addtolength{\\textheight}{1.75in} \\urlstyle{same} \\flushbottom \\raggedright \\setlength{\\tabcolsep}{0in} % Slightly tighter section headers \\titleformat{\\section}{ \\vspace{-10pt}\\scshape\\raggedright\\normalsize }{}{0em}{}[\\color{black}\\titlerule \\vspace{-8pt}] \\newcommand{\\resumeItem}[1]{ \\item\\small{#1} } \\newcommand{\\resumeItemWithTitle}[2]{ \\item\\small{\\textbf{#1}: #2} } \\newcommand{\\resumeSubheading}[4]{ \\vspace{-2pt}\\item \\begin{tabular*}{0.97\\textwidth}{l@{\\extracolsep{\\fill}}r} \\textbf{#1} & #2 \\\\ \\textit{\\small#3} & \\textit{\\small #4} \\\\ \\end{tabular*}\\vspace{-2pt} } \\newcommand{\\resumeSubHeadingListStart}{\\begin{itemize}[leftmargin=*,label={},nosep]} \\newcommand{\\resumeSubHeadingListEnd}{\\end{itemize}\\vspace{-6pt}} \\newcommand{\\resumeItemListStart}{\\begin{itemize}[nosep,label=\\textbullet,topsep=1pt,itemsep=1pt]} \\newcommand{\\resumeItemListEnd}{\\end{itemize}\\vspace{-3pt}} \\begin{document} \\small %----------HEADING----------------- \\begin{tabular*}{\\textwidth}{l@{\\extracolsep{\\fill}}r} \\textbf{\\Large Saad Ahmad} & Email: \\href{mailto:muhammadshad2002@gmail.com}{muhammadshad2002@gmail.com} \\\\ Software Engineer & Mobile: +91-7275744110 \\\\ \\href{https://github.com/SaadAhmad04}{GitHub} $|$ \\href{https://linkedin.com/in/saad-ahmad-9a316621b}{LinkedIn} $|$ \\href{https://saadahmad.vercel.app/}{Portfolio} & Pune, India \\\\ \\end{tabular*} \\vspace{-8pt} %-----------SUMMARY----------------- \\section{Summary} \\resumeSubHeadingListStart \\item Software engineer specializing in \\textbf{AI-integrated backend systems and distributed architectures}. At EPAM Systems, contributing to production search services and multi-agent SDLC frameworks with hands-on experience in \\textbf{distributed systems, microservices, CI/CD pipelines, and Azure cloud services}. \\resumeSubHeadingListEnd \\vspace{3pt} %-----------EXPERIENCE----------------- \\section{Experience} \\resumeSubHeadingListStart \\resumeSubheading {EPAM Systems}{Jan 2026 -- Present}{Software Engineer}{} \\begin{itemize}[leftmargin=1.2em,label={},nosep] \\item \\begin{tabular*}{\\dimexpr 0.97\\textwidth-1.2em\\relax}{l@{\\extracolsep{\\fill}}r} \\textit{\\small \\textbf{Smart Search Service}} & \\textit{\\small Sept 2026 -- Present} \\\\ \\textit{\\small Client: UBS} & \\textit{\\small Pune} \\\\ \\end{tabular*} \\resumeItemListStart \\resumeItemWithTitle{Smart Search Service}{Contributing to conversational AI-powered search system built with \\textbf{Python and FastAPI}, delivering intelligent search results, AI-generated answers, and context-aware information retrieval using \\textbf{Azure AI Search, Azure OpenAI, and Azure cloud services} with queue-based request orchestration.} \\resumeItemWithTitle{API Migration \\& Integration}{Completed end-to-end migration of search endpoint between backend stacks, covering analysis, implementation, integration testing, and rollout across multiple dependent services; integrated reusable cache client migrating from database-backed storage to in-memory cache.} \\resumeItemWithTitle{Infrastructure \\& Deployment Automation}{Automated cloud service provisioning using \\textbf{Ansible playbooks} for CI/CD workflows, investigated deployment environment failures through centralized and cloud-platform logs, and implemented E2E test automation for API validation.} \\resumeItemListEnd \\vspace{3pt} \\item \\begin{tabular*}{\\dimexpr 0.97\\textwidth-1.2em\\relax}{l@{\\extracolsep{\\fill}}r} \\textit{\\small \\textbf{Internal Project: EdgeFabric}} & \\textit{\\small Jan 2026 -- June 2026} \\\\ \\textit{\\small Distributed Systems \\& AI Framework} & \\textit{\\small Hyderabad} \\\\ \\end{tabular*} \\resumeItemListStart \\resumeItemWithTitle{Distributed In-Memory Cache}{Developed multi-node distributed caching system using \\textbf{Java and Spring Boot}, implementing consistent hashing for load distribution, peer-to-peer failure detection, and quorum-based replication achieving \\textbf{p99 read latency under 10ms and write latency under 20ms}.} \\resumeItemWithTitle{Microservices Architecture}{Built and integrated backend services including load balancer, cache nodes, and service registry with \\textbf{REST APIs} and event-driven communication for real-time cluster state management and automatic data rebalancing.} \\resumeItemWithTitle{Multi-Agent AI Framework \\& AgentOps}{Contributed to AI-native SDLC automation framework using orchestrated Claude-powered agents; built AgentOps observability layer with \\textbf{Loki log polling, Grafana alerting}, and AI-driven dashboard for natural language system health queries.} \\resumeItemWithTitle{CI/CD \\& MCP Integrations}{Enhanced Jenkins pipelines with containerization steps for image management and Azure VM deployment, integrated \\textbf{MCP servers} (Jenkins, Jira, SonarQube, Confluence) for tool-calling from agent workflows, and deployed containerized applications to \\textbf{Azure infrastructure}.} \\resumeItemListEnd \\end{itemize} \\vspace{6pt} \\resumeSubheading {Urbanfeat Technologies Pvt. Ltd.}{Mar 2024 -- Dec 2025}{Software Developer}{Lucknow} \\resumeItemListStart \\resumeItemWithTitle{CRM Development}{Designed and developed scalable CRM platform to manage customer interactions, lead tracking, and workflow automation with \\textbf{WhatsApp Business API} integration for real-time communication.} \\resumeItemWithTitle{Backend APIs}{Developed and optimized RESTful APIs using \\textbf{Node.js}, improving server response time by 40\\% and ensuring efficient data flow across multiple client applications.} \\resumeItemWithTitle{Database Optimization}{Designed and optimized PostgreSQL schemas and queries, improving data retrieval performance by 40\\% under production load.} \\resumeItemListEnd \\resumeSubHeadingListEnd \\vspace{4pt} %-----------CERTIFICATIONS----------------- \\section{Certifications} \\vspace{1pt} \\small \\begin{tabular*}{\\textwidth}{@{}p{0.48\\textwidth}@{\\hspace{0.04\\textwidth}}p{0.48\\textwidth}@{}} \\href{https://www.credly.com/badges/51c18d4d-11f5-43a8-8b84-505d02bda6d3}{Claude Certified Architect - Foundations} & \\href{https://www.credly.com/go/wLJAtIVB}{Gemini Enterprise Agent Development} \\\\[1pt] \\href{https://oaipartnernetwork.credential.net/a1befbd8-1895-41e2-89ee-17d9ba559633#acc.beUDsXlH}{OpenAI Cyber Deployment Practitioner} & \\href{https://learn.microsoft.com/en-us/users/saadahmad-5069/credentials/certification/github-copilot?tab=credentials-tab}{GitHub Copilot Fundamentals (GH 300)} \\\\ \\end{tabular*} \\vspace{-4pt} %-----------TECHNICAL SKILLS----------------- \\section{Technical Skills} \\begin{itemize}[leftmargin=*,label=\\textbullet,nosep,topsep=1pt] \\item \\textbf{Programming Languages}: Java, Python, Dart \\item \\textbf{Application Development}: Spring Boot, FastAPI, Node.js, REST APIs, Microservices, Distributed Systems, Flutter, LLM Integration, Agentic AI, MCP, Prompt Engineering \\item \\textbf{AI \\& Cloud Services}: Azure AI Search, Azure OpenAI, Azure Managed Redis, Claude API, Gemini API \\item \\textbf{Data \\& Services}: PostgreSQL, MySQL, SQL Server, Supabase, Firebase, Storage Queues \\item \\textbf{DevOps \\& Tools}: GitLab, Git, Jenkins, Docker, Azure, CI/CD, SonarQube, Grafana, Ansible, pytest, JaCoCo, Jira \\end{itemize} \\vspace{-4pt} %-----------EDUCATION----------------- \\section{Education} \\vspace{2pt} \\resumeSubHeadingListStart \\resumeSubheading {Master of Computer Applications (MCA)}{2024 -- 2026} {CGPA: 9.0/10}{Aligarh Muslim University, Aligarh} \\vspace{2pt} \\resumeSubheading {Bachelor of Computer Applications (BCA)}{2021 -- 2024} {CGPA: 7.9/10}{National Post Graduate College, Lucknow} \\resumeSubHeadingListEnd \\end{document}",
+      "project": "C:\\Users\\SaadAhmad\\saad-portfolio-app",
+      "branch": "main",
+      "startTime": 1797669925884,
+      "durationMs": 27376524,
+      "turns": 165,
+      "fileOps": 15,
+      "linesAdded": 456,
+      "linesRemoved": 135,
+      "linesModified": 0,
+      "netLines": 321,
+      "filesChanged": 11,
+      "filesWritten": 1,
+      "filesEdited": 10,
+      "toolCallsTotal": 110,
+      "toolCallsSuccess": 108,
+      "toolCallsFailure": 2,
+      "models": [
+        "claude-4-5-sonnet"
+      ],
+      "languages": [
+        "typescript",
+        "json"
+      ],
+      "tools": [
+        {
+          "toolName": "Edit",
+          "totalCalls": 69,
+          "successCount": 68,
+          "failureCount": 1,
+          "successRate": 98.55072463768117
+        },
+        {
+          "toolName": "Read",
+          "totalCalls": 25,
+          "successCount": 25,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Bash",
+          "totalCalls": 9,
+          "successCount": 9,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Glob",
+          "totalCalls": 4,
+          "successCount": 4,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Write",
+          "totalCalls": 2,
+          "successCount": 1,
+          "failureCount": 1,
+          "successRate": 50
+        },
+        {
+          "toolName": "Grep",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        }
+      ],
+      "tokens": {
+        "input": 1149,
+        "output": 82241,
+        "cacheRead": 15167623,
+        "cacheCreation": 1070135,
+        "cacheCreation1h": 1070135,
+        "total": 16321148
+      },
+      "costUSD": 13.428974790000002,
+      "cacheReadCostUSD": 5.0053155899999995,
+      "perModelCost": [
+        {
+          "model": "claude-sonnet-4-5-20250929",
+          "tokens": {
+            "input": 1149,
+            "output": 82241,
+            "cacheRead": 15167623,
+            "cacheCreation": 1070135,
+            "cacheCreation1h": 1070135,
+            "total": 16321148
+          },
+          "costUSD": 13.428974790000002,
+          "unpriced": false
+        }
+      ],
+      "hadLog": true,
+      "agentSessionFile": "C:\\Users\\SaadAhmad\\.claude\\projects\\C--Users-SaadAhmad-saad-portfolio-app\\7fdfb4f7-0dc4-429c-b9c2-76e28e5833c0.jsonl",
+      "costSeries": [
+        {
+          "t": 1797670008830,
+          "cost": 0.2803779,
+          "tokens": 41012
+        },
+        {
+          "t": 1797671349996,
+          "cost": 0.67586871,
+          "tokens": 212988
+        },
+        {
+          "t": 1797672045975,
+          "cost": 0.79296987,
+          "tokens": 395399
+        },
+        {
+          "t": 1797673735481,
+          "cost": 1.05272706,
+          "tokens": 656110
+        },
+        {
+          "t": 1797673852943,
+          "cost": 1.2036862200000003,
+          "tokens": 878047
+        },
+        {
+          "t": 1797673862232,
+          "cost": 1.3290410100000003,
+          "tokens": 1114912
+        },
+        {
+          "t": 1797674225522,
+          "cost": 1.5000008100000002,
+          "tokens": 1384391
+        },
+        {
+          "t": 1797674342759,
+          "cost": 1.64045079,
+          "tokens": 1670248
+        },
+        {
+          "t": 1797674382348,
+          "cost": 2.1301612200000006,
+          "tokens": 2043807
+        },
+        {
+          "t": 1797674741775,
+          "cost": 2.3045018700000006,
+          "tokens": 2361905
+        },
+        {
+          "t": 1797675347621,
+          "cost": 2.545969140000001,
+          "tokens": 2696346
+        },
+        {
+          "t": 1797675617662,
+          "cost": 2.7308856300000013,
+          "tokens": 3044068
+        },
+        {
+          "t": 1797675655801,
+          "cost": 3.0381298200000013,
+          "tokens": 3426549
+        },
+        {
+          "t": 1797676013227,
+          "cost": 3.354268170000001,
+          "tokens": 3934193
+        },
+        {
+          "t": 1797676435755,
+          "cost": 4.523952510000002,
+          "tokens": 4353601
+        },
+        {
+          "t": 1797676869348,
+          "cost": 4.7707129800000025,
+          "tokens": 4786665
+        },
+        {
+          "t": 1797676928190,
+          "cost": 4.9355430300000025,
+          "tokens": 5226949
+        },
+        {
+          "t": 1797676943819,
+          "cost": 5.096043810000003,
+          "tokens": 5670429
+        },
+        {
+          "t": 1797677103797,
+          "cost": 6.936223800000003,
+          "tokens": 6236634
+        },
+        {
+          "t": 1797677212233,
+          "cost": 7.135605510000003,
+          "tokens": 6699809
+        },
+        {
+          "t": 1797677524100,
+          "cost": 7.353164610000003,
+          "tokens": 7176378
+        },
+        {
+          "t": 1797677987254,
+          "cost": 7.563269670000002,
+          "tokens": 7664634
+        },
+        {
+          "t": 1797678006317,
+          "cost": 7.797065100000003,
+          "tokens": 8290317
+        },
+        {
+          "t": 1797678025208,
+          "cost": 7.991157570000003,
+          "tokens": 8797167
+        },
+        {
+          "t": 1797678043557,
+          "cost": 8.184055770000004,
+          "tokens": 9308115
+        },
+        {
+          "t": 1797678378083,
+          "cost": 8.408475240000005,
+          "tokens": 9827512
+        },
+        {
+          "t": 1797678518175,
+          "cost": 8.631724860000004,
+          "tokens": 10353367
+        },
+        {
+          "t": 1797678755260,
+          "cost": 8.901552330000003,
+          "tokens": 11022171
+        },
+        {
+          "t": 1797679197247,
+          "cost": 9.129038160000004,
+          "tokens": 11569831
+        },
+        {
+          "t": 1797679230009,
+          "cost": 10.077112650000005,
+          "tokens": 12130904
+        },
+        {
+          "t": 1797679488488,
+          "cost": 10.324035480000006,
+          "tokens": 12704966
+        },
+        {
+          "t": 1797679623262,
+          "cost": 10.545688560000006,
+          "tokens": 13294841
+        },
+        {
+          "t": 1797679643120,
+          "cost": 11.574268200000006,
+          "tokens": 14038791
+        },
+        {
+          "t": 1797679664683,
+          "cost": 11.804899920000006,
+          "tokens": 14640455
+        },
+        {
+          "t": 1797680034265,
+          "cost": 12.144267630000005,
+          "tokens": 15051438
+        },
+        {
+          "t": 1797680214133,
+          "cost": 12.249278250000007,
+          "tokens": 15270118
+        },
+        {
+          "t": 1797680492391,
+          "cost": 12.343022670000007,
+          "tokens": 15494527
+        },
+        {
+          "t": 1797680851877,
+          "cost": 12.697500420000004,
+          "tokens": 15796348
+        },
+        {
+          "t": 1797680968643,
+          "cost": 12.841107510000006,
+          "tokens": 16051557
+        },
+        {
+          "t": 1797697112079,
+          "cost": 13.428974790000007,
+          "tokens": 16321148
+        }
+      ],
+      "costSource": "native-estimate",
+      "costBasis": "standard-api-tokens",
+      "dispatchesComplete": true,
+      "rootOwnCostUSD": 12.2081589,
+      "unlinkedCostUSD": 0,
+      "unlinkedAgentIds": [],
+      "observedEnd": 1797697302408,
+      "rootOwnTokens": {
+        "input": 1149,
+        "output": 82241,
+        "cacheRead": 15167623,
+        "cacheCreation": 1070135,
+        "cacheCreation1h": 1070135,
+        "total": 16321148
+      },
+      "unlinkedTokens": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheCreation": 0,
+        "cacheCreation1h": 0,
+        "total": 0
+      },
+      "modelTimeline": [
+        {
+          "t": 1797670008830,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.2803779,
+          "tokens": 41012
+        },
+        {
+          "t": 1797670451394,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04077117,
+          "tokens": 42084
+        },
+        {
+          "t": 1797670767867,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.2879844,
+          "tokens": 42397
+        },
+        {
+          "t": 1797671085563,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03095532,
+          "tokens": 43346
+        },
+        {
+          "t": 1797671349996,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03577992,
+          "tokens": 44149
+        },
+        {
+          "t": 1797671626148,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03747051,
+          "tokens": 45087
+        },
+        {
+          "t": 1797671822546,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02858493,
+          "tokens": 45412
+        },
+        {
+          "t": 1797671932106,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02452923,
+          "tokens": 45662
+        },
+        {
+          "t": 1797672045975,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02651649,
+          "tokens": 46250
+        },
+        {
+          "t": 1797672127410,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05834037,
+          "tokens": 46911
+        },
+        {
+          "t": 1797672654415,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.08570496,
+          "tokens": 52507
+        },
+        {
+          "t": 1797672740605,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04598418,
+          "tokens": 52952
+        },
+        {
+          "t": 1797673204766,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03444606,
+          "tokens": 53800
+        },
+        {
+          "t": 1797673735481,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03528162,
+          "tokens": 54541
+        },
+        {
+          "t": 1797673841089,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.0205953,
+          "tokens": 54337
+        },
+        {
+          "t": 1797673846723,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02905419,
+          "tokens": 55782
+        },
+        {
+          "t": 1797673850085,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.08104074,
+          "tokens": 55855
+        },
+        {
+          "t": 1797673852943,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02026893,
+          "tokens": 55963
+        },
+        {
+          "t": 1797673855275,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02653167,
+          "tokens": 56869
+        },
+        {
+          "t": 1797673857910,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02106555,
+          "tokens": 57047
+        },
+        {
+          "t": 1797673860102,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04194828,
+          "tokens": 60364
+        },
+        {
+          "t": 1797673862232,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03580929,
+          "tokens": 62585
+        },
+        {
+          "t": 1797673864404,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03346002,
+          "tokens": 64339
+        },
+        {
+          "t": 1797673866762,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03193014,
+          "tokens": 65757
+        },
+        {
+          "t": 1797673885041,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05391375,
+          "tokens": 68833
+        },
+        {
+          "t": 1797674225522,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05165589,
+          "tokens": 70550
+        },
+        {
+          "t": 1797674316920,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03365505,
+          "tokens": 70719
+        },
+        {
+          "t": 1797674325266,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03375042,
+          "tokens": 71144
+        },
+        {
+          "t": 1797674328518,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03008643,
+          "tokens": 71438
+        },
+        {
+          "t": 1797674342759,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04295808,
+          "tokens": 72556
+        },
+        {
+          "t": 1797674348299,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.040788,
+          "tokens": 73207
+        },
+        {
+          "t": 1797674357351,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03896574,
+          "tokens": 73912
+        },
+        {
+          "t": 1797674365338,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04424607,
+          "tokens": 74903
+        },
+        {
+          "t": 1797674368274,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.32083854,
+          "tokens": 75054
+        },
+        {
+          "t": 1797674382348,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04487208,
+          "tokens": 76483
+        },
+        {
+          "t": 1797674649413,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04529712,
+          "tokens": 78520
+        },
+        {
+          "t": 1797674653815,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03257166,
+          "tokens": 78743
+        },
+        {
+          "t": 1797674733827,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05142885,
+          "tokens": 80130
+        },
+        {
+          "t": 1797674741775,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04504302,
+          "tokens": 80705
+        },
+        {
+          "t": 1797674937201,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05851032,
+          "tokens": 81806
+        },
+        {
+          "t": 1797675129004,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.07280526,
+          "tokens": 82875
+        },
+        {
+          "t": 1797675339832,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.06108531,
+          "tokens": 84610
+        },
+        {
+          "t": 1797675347621,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04906638,
+          "tokens": 85150
+        },
+        {
+          "t": 1797675428987,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05996958,
+          "tokens": 85777
+        },
+        {
+          "t": 1797675611478,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.0365475,
+          "tokens": 85960
+        },
+        {
+          "t": 1797675615057,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03407745,
+          "tokens": 86157
+        },
+        {
+          "t": 1797675617662,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05432196,
+          "tokens": 89828
+        },
+        {
+          "t": 1797675620270,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04115562,
+          "tokens": 91383
+        },
+        {
+          "t": 1797675623321,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05347716,
+          "tokens": 94730
+        },
+        {
+          "t": 1797675626517,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.12673914,
+          "tokens": 96412
+        },
+        {
+          "t": 1797675655801,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.08587227,
+          "tokens": 99956
+        },
+        {
+          "t": 1797675764456,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.13106445,
+          "tokens": 100346
+        },
+        {
+          "t": 1797675771936,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04456881,
+          "tokens": 100892
+        },
+        {
+          "t": 1797675778247,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04513476,
+          "tokens": 101461
+        },
+        {
+          "t": 1797675787696,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04517964,
+          "tokens": 102012
+        },
+        {
+          "t": 1797676013227,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05019069,
+          "tokens": 102933
+        },
+        {
+          "t": 1797676017898,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04597758,
+          "tokens": 103321
+        },
+        {
+          "t": 1797676024338,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.51207024,
+          "tokens": 103694
+        },
+        {
+          "t": 1797676260170,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.06726258,
+          "tokens": 105578
+        },
+        {
+          "t": 1797676435755,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.54437394,
+          "tokens": 106815
+        },
+        {
+          "t": 1797676645421,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05412858,
+          "tokens": 107060
+        },
+        {
+          "t": 1797676652388,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05799585,
+          "tokens": 107802
+        },
+        {
+          "t": 1797676659719,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05153709,
+          "tokens": 108235
+        },
+        {
+          "t": 1797676869348,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.08309895,
+          "tokens": 109967
+        },
+        {
+          "t": 1797676917554,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.0428769,
+          "tokens": 109753
+        },
+        {
+          "t": 1797676921218,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04194795,
+          "tokens": 109979
+        },
+        {
+          "t": 1797676924732,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04004517,
+          "tokens": 110177
+        },
+        {
+          "t": 1797676928190,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03996003,
+          "tokens": 110375
+        },
+        {
+          "t": 1797676931378,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04002537,
+          "tokens": 110573
+        },
+        {
+          "t": 1797676935370,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04012371,
+          "tokens": 110773
+        },
+        {
+          "t": 1797676938958,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04007025,
+          "tokens": 110965
+        },
+        {
+          "t": 1797676943819,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04028145,
+          "tokens": 111169
+        },
+        {
+          "t": 1797676947905,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04132161,
+          "tokens": 111428
+        },
+        {
+          "t": 1797676955203,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04359036,
+          "tokens": 111800
+        },
+        {
+          "t": 1797677038678,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.58830684,
+          "tokens": 114067
+        },
+        {
+          "t": 1797677042688,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.57968724,
+          "tokens": 114242
+        },
+        {
+          "t": 1797677103797,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.58727394,
+          "tokens": 114668
+        },
+        {
+          "t": 1797677122630,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.06304452,
+          "tokens": 115389
+        },
+        {
+          "t": 1797677127500,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.0499653,
+          "tokens": 115642
+        },
+        {
+          "t": 1797677208190,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04427445,
+          "tokens": 115996
+        },
+        {
+          "t": 1797677212233,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04209744,
+          "tokens": 116148
+        },
+        {
+          "t": 1797677349500,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.06660984,
+          "tokens": 118408
+        },
+        {
+          "t": 1797677353971,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04963068,
+          "tokens": 118678
+        },
+        {
+          "t": 1797677519382,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04904625,
+          "tokens": 119154
+        },
+        {
+          "t": 1797677524100,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05227233,
+          "tokens": 120329
+        },
+        {
+          "t": 1797677529988,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04557498,
+          "tokens": 120595
+        },
+        {
+          "t": 1797677652459,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05139024,
+          "tokens": 121590
+        },
+        {
+          "t": 1797677657151,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04568817,
+          "tokens": 121822
+        },
+        {
+          "t": 1797677987254,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.06745167,
+          "tokens": 124249
+        },
+        {
+          "t": 1797677990702,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04852419,
+          "tokens": 124449
+        },
+        {
+          "t": 1797677994624,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04683723,
+          "tokens": 124933
+        },
+        {
+          "t": 1797677998068,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.0451044,
+          "tokens": 125138
+        },
+        {
+          "t": 1797678002735,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04721838,
+          "tokens": 125475
+        },
+        {
+          "t": 1797678006317,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04611123,
+          "tokens": 125688
+        },
+        {
+          "t": 1797678012832,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05342304,
+          "tokens": 126387
+        },
+        {
+          "t": 1797678017026,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04891623,
+          "tokens": 126604
+        },
+        {
+          "t": 1797678021784,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04593699,
+          "tokens": 126823
+        },
+        {
+          "t": 1797678025208,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04581621,
+          "tokens": 127036
+        },
+        {
+          "t": 1797678029164,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04588188,
+          "tokens": 127251
+        },
+        {
+          "t": 1797678033122,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04677387,
+          "tokens": 127515
+        },
+        {
+          "t": 1797678037635,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04827702,
+          "tokens": 127836
+        },
+        {
+          "t": 1797678043557,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05196543,
+          "tokens": 128346
+        },
+        {
+          "t": 1797678049578,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05554296,
+          "tokens": 129001
+        },
+        {
+          "t": 1797678057661,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05200767,
+          "tokens": 129380
+        },
+        {
+          "t": 1797678373163,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05973792,
+          "tokens": 130358
+        },
+        {
+          "t": 1797678378083,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05713092,
+          "tokens": 130658
+        },
+        {
+          "t": 1797678382350,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.0481338,
+          "tokens": 130903
+        },
+        {
+          "t": 1797678386406,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.0473748,
+          "tokens": 131118
+        },
+        {
+          "t": 1797678392545,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.0567237,
+          "tokens": 131407
+        },
+        {
+          "t": 1797678518175,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.07101732,
+          "tokens": 132427
+        },
+        {
+          "t": 1797678546444,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04841166,
+          "tokens": 132514
+        },
+        {
+          "t": 1797678550293,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04688607,
+          "tokens": 132629
+        },
+        {
+          "t": 1797678669710,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.06526707,
+          "tokens": 133795
+        },
+        {
+          "t": 1797678750895,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05819682,
+          "tokens": 134809
+        },
+        {
+          "t": 1797678755260,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05106585,
+          "tokens": 135057
+        },
+        {
+          "t": 1797678759843,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05057415,
+          "tokens": 135366
+        },
+        {
+          "t": 1797678768228,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05306829,
+          "tokens": 135807
+        },
+        {
+          "t": 1797679084761,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.07038636,
+          "tokens": 138231
+        },
+        {
+          "t": 1797679197247,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05345703,
+          "tokens": 138256
+        },
+        {
+          "t": 1797679208411,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.06088665,
+          "tokens": 139032
+        },
+        {
+          "t": 1797679220961,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.76336524,
+          "tokens": 140353
+        },
+        {
+          "t": 1797679226342,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.06420216,
+          "tokens": 140699
+        },
+        {
+          "t": 1797679230009,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05962044,
+          "tokens": 140989
+        },
+        {
+          "t": 1797679234324,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05673327,
+          "tokens": 141642
+        },
+        {
+          "t": 1797679242464,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05776683,
+          "tokens": 142039
+        },
+        {
+          "t": 1797679484062,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.06402858,
+          "tokens": 143887
+        },
+        {
+          "t": 1797679488488,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.06839415,
+          "tokens": 146494
+        },
+        {
+          "t": 1797679492778,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.0544665,
+          "tokens": 146979
+        },
+        {
+          "t": 1797679498051,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05592576,
+          "tokens": 147372
+        },
+        {
+          "t": 1797679504147,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05463645,
+          "tokens": 147636
+        },
+        {
+          "t": 1797679623262,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05662437,
+          "tokens": 147888
+        },
+        {
+          "t": 1797679627329,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05393718,
+          "tokens": 148066
+        },
+        {
+          "t": 1797679631452,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05221656,
+          "tokens": 148265
+        },
+        {
+          "t": 1797679635856,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05457969,
+          "tokens": 148758
+        },
+        {
+          "t": 1797679639893,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05524167,
+          "tokens": 149321
+        },
+        {
+          "t": 1797679643120,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.81260454,
+          "tokens": 149540
+        },
+        {
+          "t": 1797679646892,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05396127,
+          "tokens": 149726
+        },
+        {
+          "t": 1797679652478,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05445363,
+          "tokens": 150066
+        },
+        {
+          "t": 1797679657297,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.05353524,
+          "tokens": 150252
+        },
+        {
+          "t": 1797679664683,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.06868158,
+          "tokens": 151620
+        },
+        {
+          "t": 1797679671549,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.06359826,
+          "tokens": 151901
+        },
+        {
+          "t": 1797679862381,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.07581255,
+          "tokens": 153208
+        },
+        {
+          "t": 1797680031920,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.17849964,
+          "tokens": 52893
+        },
+        {
+          "t": 1797680034265,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02145726,
+          "tokens": 52981
+        },
+        {
+          "t": 1797680176756,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02393589,
+          "tokens": 53268
+        },
+        {
+          "t": 1797680185775,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03205224,
+          "tokens": 54655
+        },
+        {
+          "t": 1797680199671,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02411277,
+          "tokens": 55176
+        },
+        {
+          "t": 1797680214133,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02490972,
+          "tokens": 55581
+        },
+        {
+          "t": 1797680422676,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02640066,
+          "tokens": 55925
+        },
+        {
+          "t": 1797680454137,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02412564,
+          "tokens": 56067
+        },
+        {
+          "t": 1797680456340,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02149389,
+          "tokens": 56149
+        },
+        {
+          "t": 1797680492391,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02172423,
+          "tokens": 56268
+        },
+        {
+          "t": 1797680499229,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02101671,
+          "tokens": 56415
+        },
+        {
+          "t": 1797680768695,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.21013674,
+          "tokens": 58126
+        },
+        {
+          "t": 1797680774048,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.0609708,
+          "tokens": 61950
+        },
+        {
+          "t": 1797680779127,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02771505,
+          "tokens": 62215
+        },
+        {
+          "t": 1797680851877,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03463845,
+          "tokens": 63115
+        },
+        {
+          "t": 1797680856754,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.0294624,
+          "tokens": 63379
+        },
+        {
+          "t": 1797680908648,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.03009435,
+          "tokens": 63769
+        },
+        {
+          "t": 1797680912643,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.06033324,
+          "tokens": 63962
+        },
+        {
+          "t": 1797680968643,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.0237171,
+          "tokens": 64099
+        },
+        {
+          "t": 1797680971493,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.0240009,
+          "tokens": 64259
+        },
+        {
+          "t": 1797680977101,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.02575386,
+          "tokens": 64585
+        },
+        {
+          "t": 1797697105461,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.4926174,
+          "tokens": 70240
+        },
+        {
+          "t": 1797697112079,
+          "model": "claude-sonnet-4-5-20250929",
+          "costUSD": 0.04549512,
+          "tokens": 70507
+        }
+      ],
+      "routedTurnsPct": 0,
+      "skillInvocations": [],
+      "agentInvocations": [],
+      "commandInvocations": [],
+      "sessionSource": "Pure chat"
+    }
+  ]
+}
