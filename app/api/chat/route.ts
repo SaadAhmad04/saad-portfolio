@@ -48,7 +48,7 @@ PREVIOUS ROLE:
 - Developed RESTful APIs with Node.js — improved response time by 40%
 - Optimized PostgreSQL schemas — improved data retrieval by 40%
 - Developed cross-platform Flutter applications
-- NOTE: This was part-time remote work (5-10 PM) while pursuing MCA full-time. Saad attended MCA classes (ending around 2-3 PM) and then worked remotely for Urbanfeat in the evenings. If asked how he managed both job and studies simultaneously, explain this arrangement.
+- NOTE: This was part-time remote work while pursuing MCA full-time. If asked how he managed both job and studies, explain: "Saad worked part-time remotely for Urbanfeat while pursuing his MCA full-time, balancing academic commitments with professional experience." Keep it brief and professional — do NOT mention specific hours.
 
 INTERNSHIP:
 - Flutter Developer Intern at Softflew Technologies, Lucknow (Dec 2023 – Feb 2024)
