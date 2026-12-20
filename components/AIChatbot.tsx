@@ -10,7 +10,7 @@ const SUGGESTED_CHIPS = [
   "What does Saad work on?",
   "Tell me about his projects",
   "What are his skills?",
-  "Any publications?",
+  "Tell me about his AI experience",
 ];
 
 function TypingDots() {
