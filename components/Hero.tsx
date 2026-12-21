@@ -66,7 +66,7 @@ export default function Hero() {
             </motion.h1>
 
             <motion.div {...fadeUp(0.22)} className="text-xl font-semibold text-[var(--accent)] mb-5 leading-snug">
-              Software Engineer — AI-Native Development
+              Software Engineer | AI-Native Development
             </motion.div>
 
             <motion.div
